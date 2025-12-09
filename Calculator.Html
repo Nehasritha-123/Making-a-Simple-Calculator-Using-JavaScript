@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Making a simple calculator</title>
+</head>
+
+<body>
+    <h1>Simple Calculator App📱</h1>
+    <h2>Let us find the sum of 3 numbers!</h2>
+
+    <p>Javascript variables</p>
+
+    <p>This app involves entering numbers with digit keys (0-9, decimal point),
+        selecting an operation (+, -, *, ÷), entering the second number with
+        third number if optional, and pressing the equals (=) key for the answer.
+    </p>
+
+    <p id="result"></p>
+
+    <script>
+        var num1 = 10;
+        var num2 = 8;
+        var num3 = 4;
+        var sum = num1 + num2 + num3;
+        document.getElementById("result").innerHTML = "the total sum is: " + sum;
+    </script>
+
+    <h3>Using Javascript Operators</h3>
+    <p>Let us find out the sum between the different numbers!</p>
+    <p id="demo"></p>
+
+    <script>
+        // Multiplication order //
+        var a = 5;
+        var b = 15;
+        var c = a * b;
+
+        document.getElementById("demo").innerHTML = c;
+    </script>
+
+</body>
+
+</html>
